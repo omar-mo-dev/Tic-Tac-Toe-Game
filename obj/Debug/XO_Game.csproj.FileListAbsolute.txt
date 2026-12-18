@@ -1,0 +1,11 @@
+F:\Projects On GitHub\XO_Game\bin\Debug\XO_Game.exe.config
+F:\Projects On GitHub\XO_Game\bin\Debug\XO_Game.exe
+F:\Projects On GitHub\XO_Game\bin\Debug\XO_Game.pdb
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.csproj.AssemblyReference.cache
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.Properties.Resources.resources
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.csproj.GenerateResource.cache
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.csproj.CoreCompileInputs.cache
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.exe
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.pdb
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.exe.config
+F:\Projects On GitHub\XO_Game\obj\Debug\XO_Game.TicTacToeGame.resources
